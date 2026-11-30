@@ -147,3 +147,10 @@ $RECYCLE.BIN/
 **/env/
 **/ENV/
 **/virtualenv/
+
+
+# Vector Database Practice Data
+17_Vector_Databases/app/Databases/chroma_db/
+17_Vector_Databases/app/Searching/chroma_db/
+17_Vector_Databases/app/DB_types/chromadb_practice/
+17_Vector_Databases/app/DB_types/qdrant_data/
